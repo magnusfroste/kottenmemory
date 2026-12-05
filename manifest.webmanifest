@@ -1,0 +1,11 @@
+{
+  "name": "Kottens memory",
+  "short_name": "Memory",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f4e8",
+  "theme_color": "#3f7d4f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

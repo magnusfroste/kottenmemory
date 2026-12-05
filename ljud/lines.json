@@ -1,0 +1,194 @@
+[
+ {
+  "id": "hej",
+  "text": "Hej! Jag är Kotten. Vill du spela memory med mig? Tryck på en bild."
+ },
+ {
+  "id": "t-djur",
+  "text": "Nu spelar vi med djur!"
+ },
+ {
+  "id": "t-frukt",
+  "text": "Nu spelar vi med frukt!"
+ },
+ {
+  "id": "t-fordon",
+  "text": "Nu spelar vi med fordon!"
+ },
+ {
+  "id": "t-skogen",
+  "text": "Nu spelar vi med saker från skogen!"
+ },
+ {
+  "id": "regel-bild",
+  "text": "Vänd två kort. Hitta två bilder som är likadana."
+ },
+ {
+  "id": "regel-ljud",
+  "text": "Vänd två kort och lyssna. Hitta två kort som säger samma sak."
+ },
+ {
+  "id": "lage-bild",
+  "text": "Bild-memory. Hitta två likadana bilder."
+ },
+ {
+  "id": "lage-ljud",
+  "text": "Ljud-memory. Hitta två kort som låter likadant."
+ },
+ {
+  "id": "med-kotten",
+  "text": "Jag spelar med! Vi turas om."
+ },
+ {
+  "id": "utan-kotten",
+  "text": "Nu spelar du själv."
+ },
+ {
+  "id": "par-1",
+  "text": "Ett par! Bra hittat!"
+ },
+ {
+  "id": "par-2",
+  "text": "Ja! De är likadana!"
+ },
+ {
+  "id": "par-3",
+  "text": "Snyggt! Där var paret!"
+ },
+ {
+  "id": "miss-1",
+  "text": "Inte samma. Vi vänder tillbaka dem."
+ },
+ {
+  "id": "miss-2",
+  "text": "Olika! Kommer du ihåg var de låg?"
+ },
+ {
+  "id": "visa",
+  "text": "Titta! Den andra ligger här."
+ },
+ {
+  "id": "din-tur",
+  "text": "Din tur! Vänd två kort."
+ },
+ {
+  "id": "min-tur",
+  "text": "Nu är det min tur. Jag tittar noga."
+ },
+ {
+  "id": "kotten-par",
+  "text": "Jag hittade ett par! Nu är det din tur."
+ },
+ {
+  "id": "kotten-miss",
+  "text": "Oj, de var inte lika. Din tur!"
+ },
+ {
+  "id": "klar",
+  "text": "Hurra! Du hittade alla par! Vill du spela en gång till?"
+ },
+ {
+  "id": "klar-tillsammans",
+  "text": "Hurra! Vi hittade alla par tillsammans! En gång till?"
+ },
+ {
+  "id": "fler",
+  "text": "Nu blir det fler kort!"
+ },
+ {
+  "id": "w-katt",
+  "text": "En katt."
+ },
+ {
+  "id": "w-mus",
+  "text": "En mus."
+ },
+ {
+  "id": "w-elefant",
+  "text": "En elefant."
+ },
+ {
+  "id": "w-ko",
+  "text": "En ko."
+ },
+ {
+  "id": "w-krokodil",
+  "text": "En krokodil."
+ },
+ {
+  "id": "w-fjaril",
+  "text": "En fjäril."
+ },
+ {
+  "id": "w-apple",
+  "text": "Ett äpple."
+ },
+ {
+  "id": "w-banan",
+  "text": "En banan."
+ },
+ {
+  "id": "w-blabar",
+  "text": "Blåbär."
+ },
+ {
+  "id": "w-paron",
+  "text": "Ett päron."
+ },
+ {
+  "id": "w-apelsin",
+  "text": "En apelsin."
+ },
+ {
+  "id": "w-jordgubbe",
+  "text": "En jordgubbe."
+ },
+ {
+  "id": "w-bil",
+  "text": "En bil."
+ },
+ {
+  "id": "w-cykel",
+  "text": "En cykel."
+ },
+ {
+  "id": "w-bat",
+  "text": "En båt."
+ },
+ {
+  "id": "w-buss",
+  "text": "En buss."
+ },
+ {
+  "id": "w-tag",
+  "text": "Ett tåg."
+ },
+ {
+  "id": "w-traktor",
+  "text": "En traktor."
+ },
+ {
+  "id": "w-kotte",
+  "text": "En kotte."
+ },
+ {
+  "id": "w-svamp",
+  "text": "En svamp."
+ },
+ {
+  "id": "w-ekorre",
+  "text": "En ekorre."
+ },
+ {
+  "id": "w-igelkott",
+  "text": "En igelkott."
+ },
+ {
+  "id": "w-lov",
+  "text": "Ett löv."
+ },
+ {
+  "id": "w-sten",
+  "text": "En sten."
+ }
+]

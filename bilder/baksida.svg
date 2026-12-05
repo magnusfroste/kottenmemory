@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="10" cy="10" r="4" fill="#6aa877"/>
+      <circle cx="30" cy="30" r="3" fill="#6aa877"/>
+    </pattern>
+  </defs>
+  <rect width="200" height="200" fill="#4f8e5d"/>
+  <rect width="200" height="200" fill="url(#p)"/>
+  <rect x="12" y="12" width="176" height="176" rx="18" fill="none" stroke="#f3ecd2" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="50" fill="#f3ecd2"/>
+  <polygon points="100.0,62.0 110.0,88.2 138.0,89.6 116.2,107.3 123.5,134.4 100.0,119.0 76.5,134.4 83.8,107.3 62.0,89.6 90.0,88.2" fill="#f4b400" stroke="#7a5a00" stroke-width="5" stroke-linejoin="round"/>
+</svg>

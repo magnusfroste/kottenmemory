@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- On skolappar.org Kotten, Skolappar's home button, floats at the top left: the 80 × 80 px there stay
+       empty (style.css, .bar; the screens start below it). -->
+  <title>Kottens memory – vänd korten och hitta paren</title>
+  <meta name="description" content="Memory för förskolan: vänd två kort och hitta paren – djur, frukt, fordon och skogen. Varje kort säger sitt ord, ljud-memory och turtagning med Kotten.">
+  <meta name="theme-color" content="#3f7d4f">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="bar">
+      <div class="pips" id="pips" role="progressbar" aria-label="Hittade par" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" hidden></div>
+      <span class="spacer"></span>
+      <button class="icon-button" id="home" type="button" aria-label="Tillbaka till början" hidden>🏠</button>
+      <button class="icon-button" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: Kotten says hello, the child chooses cards by their pictures -->
+    <section class="screen" id="start">
+      <div class="hello">
+        <button class="kotten-talk" id="hello" type="button" aria-label="Kotten säger hej – tryck för att höra">
+          <img src="bilder/kotten/hej.svg" alt="">
+        </button>
+        <div class="hello-text">
+          <h1>Kottens memory</h1>
+          <p class="trains">Tränar: minne, ord och turtagning – <span class="nowrap">Lpfö 18</span></p>
+        </div>
+      </div>
+
+      <div class="themes" id="themes"></div>
+
+      <div class="choices">
+        <div class="seg" role="group" aria-label="Vilket memory">
+          <button class="seg-btn" type="button" data-mode="bild" aria-pressed="true" aria-label="Bild-memory: hitta två likadana bilder">
+            <span class="seg-pic" aria-hidden="true"><img src="bilder/katt.svg" alt=""><img src="bilder/katt.svg" alt=""></span>
+            <span class="seg-name">Bilder</span>
+          </button>
+          <button class="seg-btn" type="button" data-mode="ljud" aria-pressed="false" aria-label="Ljud-memory: hitta två kort som låter likadant">
+            <span class="seg-pic speaker-pic" aria-hidden="true"></span>
+            <span class="seg-name">Ljud</span>
+          </button>
+        </div>
+        <button class="together" id="together" type="button" aria-pressed="false" aria-label="Kotten spelar med">
+          <img src="bilder/kotten/gillar.svg" alt="">
+          <span class="together-name">Kotten spelar med</span>
+          <span class="switch" aria-hidden="true"><span></span></span>
+        </button>
+      </div>
+
+      <details class="adult" id="adult">
+        <summary>För vuxna</summary>
+        <div class="today" id="today"></div>
+        <p><b>Vad barnet övar (Lpfö 18).</b></p>
+        <ul>
+          <li><b>Minne och koncentration.</b> Barnet håller kvar blicken på korten och minns var en bild låg – lärande i lek, som Lpfö 18 lägger grunden på.</li>
+          <li><b>Ord och begrepp.</b> Varje kort säger sitt ord, så barnet hör och lär sig namn på djur, frukt, fordon och saker i skogen – ”ett nyanserat talspråk, ordförråd och begrepp”.</li>
+          <li><b>Att lyssna.</b> I ljud-memory visar korten bara en högtalare: paren hittas med örat.</li>
+          <li><b>Turtagning och regler.</b> När Kotten spelar med turas ni om – att ”fungera enskilt och i grupp … och ta ansvar för gemensamma regler”.</li>
+        </ul>
+        <p><b>Så spelar ni.</b> Tryck på en av de fyra bilderna för att välja kort. Barnet vänder två kort åt gången; är de likadana stannar de uppe. Första gången är det 2 par (4 kort), sedan 3, 4 och 6 par när det går bra – och färre igen om det blir svårt. Blir det fel två gånger i rad visar Kotten var det andra kortet ligger. Ingen tid och inga poäng; Kotten vinner aldrig över barnet – ni hittar paren tillsammans.</p>
+        <p><b>Prata om det tillsammans.</b></p>
+        <ul>
+          <li>Säg orden högt tillsammans med Kotten och fråga: ”Var låg den andra katten?”</li>
+          <li>Turas om på riktigt: ett kort var, och säg ”din tur – min tur”.</li>
+          <li>Leta saker från korten i verkligheten: en kotte på promenaden, ett äpple i fruktskålen, en buss på gatan.</li>
+        </ul>
+        <div class="adult-size">
+          <p><b>Antal kort</b> (annars väljer appen själv):</p>
+          <div class="size-buttons" id="sizes"></div>
+        </div>
+        <p><b>Gratis – ingen reklam, inga köp, inget sparas utanför enheten.</b> Bara hur långt barnet har kommit och dagens rundor sparas, på den här enheten. Inga konton, inga uppgifter om barnet.</p>
+        <p>Bilder: Kotten från Skolappar, övriga bilder från Shipholm. Röst: OmniVoice (k2-fsa, CC BY-NC). Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.</p>
+      </details>
+      <p class="facts">Förskola, 3–5 år · memory med bilder och ljud</p>
+      <p class="version" id="version"></p>
+      <p class="version">Röst: OmniVoice · CC BY-NC</p>
+    </section>
+
+    <!-- Playing: Kotten on the side (whose turn, the instruction again), the cards -->
+    <section class="screen" id="play" hidden>
+      <div class="coach">
+        <button class="kotten-talk" id="repeat" type="button" aria-label="Hör hur man spelar igen">
+          <img id="coach-img" src="bilder/kotten/vantar.svg" alt="">
+          <span class="ear" aria-hidden="true">🔈</span>
+        </button>
+        <div class="turn" id="turn" aria-live="polite" hidden>
+          <span class="turn-who" id="turn-who" aria-hidden="true"></span>
+          <span class="turn-text" id="turn-text"></span>
+        </div>
+      </div>
+      <div class="board-wrap" id="board-wrap">
+        <div class="board" id="board" role="grid" aria-label="Memorykort"></div>
+      </div>
+    </section>
+
+    <!-- The end of a board: Kotten cheers, the pairs that were found, play again -->
+    <section class="screen" id="done" hidden>
+      <div class="cheer">
+        <div class="burst" id="burst" aria-hidden="true"></div>
+        <img src="bilder/kotten/jublar.svg" alt="Kotten jublar">
+      </div>
+      <div class="found" id="found" aria-label="Paren ni hittade"></div>
+      <div class="end-buttons">
+        <button class="primary" id="again" type="button" aria-label="En gång till">↻ <span>En gång till</span></button>
+        <button class="secondary" id="others" type="button" aria-label="Välj andra kort">🏠 <span>Andra kort</span></button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
