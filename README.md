@@ -1,16 +1,19 @@
-# Kottens memory
+# Kottens memory – vänd korten och hitta paren
 
-Memory för förskolan (3–5 år): vänd två kort och hitta paren. Fyra kortlekar – djur, frukt, fordon och
-skogen – och varje kort säger sitt ord när det vänds. Brädet börjar med 2 par (4 kort) och växer till 3, 4
-och 6 par när det går bra (och krymper igen när det är svårt). I **ljud-memory** visar korten bara en
-högtalare: barnet hittar paren med örat, och bilderna syns när paret är hittat. **Kotten spelar med** är
-ett val: barnet och Kotten turas om, Kotten minns en del men inte allt, och paren hittas tillsammans –
-ingen vinner, ingen räknar poäng. Ingen tid.
+Memory för förskolan: vänd två kort och hitta paren – djur, frukt, fordon och skogen. Varje kort säger sitt ord, och Kotten kan spela med.
 
-Nothing needs reading: every instruction is a recorded line, a speaker button on Kotten repeats it.
-Text on screen is for the adult.
+![Kottens memory – vänd korten och hitta paren](https://www.skolappar.org/images/5467b225330e741c11e8a413394a6846.png)
 
-## Lpfö 18 – what the child practises
+**Spela:** https://kottenmemory.skolappar.org · **På Skolappar:** [skolappar.org/app/kottenmemory](https://www.skolappar.org/app/kottenmemory) · öppen källkod (MIT)
+
+## Om appen
+
+Klassiskt memory för 3–5-åringar med stora bildkort och fyra kortlekar: djur, frukt, fordon och skogen. Varje kort säger sitt ord när det vänds, så barnet lär sig namnen medan det spelar, och inget behöver läsas. Brädet börjar med 2 par och växer till 3, 4 och 6 par när det går bra. I ljud-memory visar korten bara en högtalare och barnet hittar paren med örat. Om man vill spelar Kotten med och ni turas om – utan tid och utan poäng. Gratis, ingen reklam och inga köp.
+
+## Läroplanen
+
+Kottens memory är gjord för förskolan och utgår från förskolans läroplan, Lpfö 18.
+
 - **Minne och koncentration** – keep attention on the board and remember where a picture lay; learning
   through play.
 - **Ordförråd och begrepp** – each card says its word (”ett nyanserat talspråk, ordförråd och begrepp”):
@@ -21,7 +24,12 @@ Text on screen is for the adult.
 
 `curriculum.json` is `[]`: förskolan has no centralt innehåll.
 
+## Om Skolappar
+
+Kottens memory är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lpfö 18 för förskolan, Lgr22 för grundskolan), är gratis att använda och är öppen källkod. Kottens memory körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
+
 ## Play
+
 - Start: Kotten says hello. Four big picture buttons choose the cards; two toggles choose Bilder/Ljud and
   whether Kotten plays along (each toggle says what it does). A calm line for the adult says what it trains.
 - A board: tap two cards. Same → they stay up with a ✓ and a green frame, a pip in the top bar fills with
@@ -37,6 +45,7 @@ Text on screen is for the adult.
   köp, inget sparas utanför enheten", the voice attribution.
 
 ## Files
+
 - `tasks.js` – the four card sets, board sizes, line ids. `app.js` – the engine, built on the grund
   starter's (store, report, Web Audio tones, recorded lines) with the memory board, ljud-memory and Kotten's
   turns. `style.css`, `index.html`.
@@ -47,3 +56,13 @@ Text on screen is for the adult.
 - Play data: `round_start`, `level` (1–4 = 2/3/4/6 pairs), `hint`, `round_done` (percent: pairs ÷ tries;
   100 when played together), `sound_off`.
 - Saved on the device only (`localStorage` key `kottenmemory`): level, sound, choices, today's summary.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
